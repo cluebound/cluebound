@@ -41,8 +41,8 @@
 <h2>The short version</h2>
 <ul>
   <li><strong>No account, no ads, no tracking.</strong> We never ask for your name or email, we don't use advertising identifiers, and there are no third-party ad or analytics kits in the app.</li>
-  <li><strong>Your progress stays on your phone.</strong> Cases, scores, streaks, settings and your conversations with suspects are saved on your device.</li>
-  <li><strong>Cloud AI is your choice.</strong> When suspects are played by Claude, Anthropic's AI, your questions go through our server to Anthropic so a suspect can answer. The game asks before the first one is sent. Say no and suspects are played by the AI on your device instead.</li>
+  <li><strong>Your progress stays with you.</strong> Cases, scores, streaks, settings and your conversations with suspects are saved on your device. If you are signed in to iCloud, your progress is also kept in your own iCloud account, so it follows you to a new phone. We can't see it.</li>
+  <li><strong>Cloud AI is your choice.</strong> When suspects are played by Claude, Anthropic's AI, your questions go through our server to Anthropic so a suspect can answer. The game asks before the first one is sent. Say no and suspects are played by the AI on your device instead. With Cluebound Plus, the suspects' answers are also spoken in voices made by Cartesia.</li>
   <li><strong>We don't sell or share your data</strong> for advertising or anything else.</li>
 </ul>
 
@@ -52,12 +52,15 @@
   <li>Your conversations with suspects. They are kept on the device so you can carry on a case; we don't keep a copy.</li>
   <li>Your settings, including your answer about cloud AI.</li>
   <li><strong>Spoken questions.</strong> If you use the microphone, your voice is turned into text by Apple's speech recognition on the device. The audio is not saved and is not sent anywhere. The microphone is only on while you are using it.</li>
-  <li><strong>Suspect voices</strong> are generated on your device. The text they speak is not sent anywhere.</li>
+  <li><strong>Suspect voices</strong> are generated on your device, unless you have Cluebound Plus and allow cloud AI (see &ldquo;Suspect voices for Plus members&rdquo; below).</li>
   <li><strong>Reminders</strong> (daily case, streak) are scheduled on your device. No server is involved.</li>
   <li>When suspects are played by Apple's on-device AI, your questions never leave the device.</li>
   <li>A short log of the game's own events (for example "case started"), with times, used by the game itself. It is deleted after 30 days and is not sent anywhere.</li>
 </ul>
 <p>Like everything else in your iPhone's storage, this can be included in your own iCloud or computer backup, which we can't see.</p>
+
+<h2>Your progress in your iCloud</h2>
+<p>If you are signed in to iCloud, the game keeps a copy of your progress (cases finished, scores, stars, streak days, rank, achievements and whether you have finished the tutorial) in your own iCloud account, using Apple's iCloud storage, so it carries over to your other devices or a new phone. It sits in your account's private storage: we can't see it, and it is never sent to our server. Your conversations with suspects and your settings are not copied. There is nothing to sign up for: if you are not signed in, progress stays on this device only. To remove the copy, delete Cluebound's data in your iPhone's Settings &gt; [your name] &gt; iCloud &gt; Manage Account Storage.</p>
 
 <h2>What leaves your phone, and why</h2>
 
@@ -72,9 +75,14 @@
 <p>Anthropic processes this under its commercial terms for businesses that use its API: it does not use it to train its models, and it deletes it within 30 days, keeping it longer only where needed for safety or legal reasons. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a> for details.</p>
 <p>The suspects are fictional and their answers are written by an AI, so they can be surprising or wrong. Please don't type real personal information, such as your full name, address or anything about your health, into your questions. The game doesn't need it.</p>
 <p>You can change your answer at any time in <strong>Settings &gt; Cloud AI</strong>. If you say no, suspects are played by Apple's AI on your device, or with short pre-written replies on devices that can't run it.</p>
+<p><strong>Versions before 1.1.</strong> In Cluebound 1.0 versions, Plus members' questions go straight from the game to Anthropic over an encrypted connection, not through our server, and the game doesn't ask first or have the Settings &gt; Cloud AI choice. What is sent is the same as above (your question, the earlier questions and answers with that suspect, and the suspect's character notes), with no name, account or device identifier; as with any internet connection, Anthropic sees your device's IP address. Those versions send nothing to our server. Update the game to get the choice described above.</p>
+
+<h3>Suspect voices for Plus members</h3>
+<p>With Cluebound Plus and cloud AI allowed, suspects speak their answers in voices made by <strong>Cartesia</strong>, a speech company. For each sentence a suspect says, the game sends our server the sentence and which case and suspect is speaking. Our server passes the sentence to Cartesia and streams the audio back. The sentence is the suspect's answer, written by the AI, so it can repeat words from your question. Nothing that identifies you goes on to Cartesia: no name, account, device identifier or purchase information (our server checks your subscription itself, as described in section 2). <strong>Our server does not store the sentence.</strong> Lines written for the cases, such as a suspect's opening statement, are recorded once and kept on our server for every player; they contain nothing from you.</p>
+<p>Cartesia handles the text under its own terms; see <a href="https://cartesia.ai/legal/privacy">Cartesia's privacy policy</a>. If Cartesia can't be reached, the voice on your device speaks instead. Saying no to cloud AI keeps every voice on your device.</p>
 
 <h3>2. Checking your subscription (Cluebound Plus)</h3>
-<p>Apple handles all payments; we never see your payment details, name or Apple Account. To confirm that a cloud AI request comes from an active subscriber, the game sends the signed proof of purchase that Apple gives the app. Our server checks Apple's signature and uses the subscription's anonymous transaction number to keep a small record: how much cloud AI was used today (to keep usage fair and costs in check), and the subscription's status as Apple last reported it to us (active or refunded, with the date of Apple's message). Apple sends these status messages to our server directly when a subscription starts, renews or is refunded. An earlier day's usage is deleted the next time the subscription is used. The status record is kept so a refunded subscription can't keep using cloud AI; ask us and we will delete it.</p>
+<p>Apple handles all payments; we never see your payment details, name or Apple Account. To confirm that a cloud AI request comes from an active subscriber, the game sends the signed proof of purchase that Apple gives the app. Our server checks Apple's signature and uses the subscription's anonymous transaction number to keep a small record: how much cloud AI was used today and how much suspect voice this month (to keep usage fair and costs in check), and the subscription's status as Apple last reported it to us (active or refunded, with the date of Apple's message). Apple sends these status messages to our server directly when a subscription starts, renews or is refunded. An earlier day's or month's usage is deleted the next time the subscription is used. The status record is kept so a refunded subscription can't keep using cloud AI; ask us and we will delete it.</p>
 
 <h3>3. Free cloud AI cases for new players</h3>
 <p>To make sure each new player gets the free cases only once, the game uses Apple's App Attest. Your device creates a key that belongs to this install of Cluebound; Apple vouches that it comes from the real app on a real device, and our server keeps the key's public half with the numbers of the free cases it has played and how much AI it has used. This key is not linked to you, your Apple Account or other apps, and it is never used for advertising. The record is kept so the free cases can't be claimed again; it identifies an install of the game, not a person. Our server also keeps a daily total of free cloud AI use across all players, deleted after 35 days.</p>
@@ -83,25 +91,35 @@
 <p>The game counts a few events: the app was opened (once a day, with a rough "days since install" group such as "2-6"), a case was started or completed for the first time on this device (with the case number and, for a finished case, whether it was solved, the stars earned and a rough number-of-questions group such as "4-6"), the share button was tapped, a friend's challenge link was opened (with the case number only), and the subscription screen was shown or led to a purchase. Each event only adds 1 to a daily total on our server. No identifier, no timestamp beyond the day, and no free text is sent or stored, so the totals cannot be traced back to anyone. We use them to see how players fare on each case (for example "solved by 42% of detectives") and whether the game is working. Turn them off in <strong>Settings &gt; Privacy</strong>.</p>
 <p>Separately, our server keeps its own daily totals for free cloud AI cases (for example how many questions were asked in each case, how many new players started one, and how many requests were turned away). They are counted on the server as part of running the free cases, so the setting above doesn't change them; like the other totals, they contain no identifier and can't be traced to anyone.</p>
 
+<p>With the same setting on, the game also sends crash and performance reports that Apple's MetricKit prepares on your device: when the game crashed or froze, where in the game's code it happened, how long it took to start, and how much memory and battery it used, with the device model, iOS version and game version. They contain nothing you typed and no identifier. We keep them for 30 days to find and fix problems.</p>
+
+<h3>Bug reports (test versions only)</h3>
+<p>In test versions of the game (TestFlight, which is also the version Apple's reviewers use), shaking your phone opens a &ldquo;Report a Bug&rdquo; screen. It does not depend on the setting above, and nothing is sent unless you choose to: only if you tap Send does it send us: your note; a screenshot of that screen (you can leave it out; it shows whatever was on screen, which on a suspect's screen is your conversation); which screen you were on; the case (its number and title, whether it was the Daily case, and how many questions you had left) and the suspect you were questioning; whether you have Plus; whether the 3D stage and the voices are turned on; the game version, build and whether it is a test version; your device model and iOS version; and recent technical log lines from the game (they contain no questions or answers). To show that the report comes from a test version, the game also sends the signed record Apple gives every install of an app; our server checks Apple's signature and does not keep it. We keep these reports for 30 days. &ldquo;Email instead&rdquo; puts the same report in an email draft to us, which you see before you send it. The App Store version of the game has no bug report screen.</p>
+
 <h3>5. Downloads and case statistics</h3>
 <p>The game downloads the 3D rooms for a case from our server (stored with Cloudflare) when you first open it, and may download voice files the same way. It also fetches how other players did on a case. These requests name only the file or case they need and carry nothing about you.</p>
 
 <h3>6. What you choose to send</h3>
-<p>If you share a challenge with a friend, the link you share contains the case number and your result (solved or not, stars, and a rough number of questions). If you write to us from Settings &gt; Contact Support, the email draft includes the game's version and your iOS version to help us answer; you see it before you send it.</p>
+<p>If you share a challenge with a friend, the link you share contains the case number and your result (solved or not, stars, and a rough number of questions). If you write to us from Settings &gt; Contact Support, the email draft includes the game's version and your iOS version to help us answer; you see it before you send it. If you tap Report This Reply on a suspect's answer, the email draft includes that answer, the case number, the suspect's name, which AI answered and the game's version, but not your questions; you see it before you send it.</p>
 
 <h3>7. The basics of being online</h3>
-<p>Like any internet service, our server sees your device's IP address when the game connects. We use a scrambled (hashed) form of it, for about a minute, to stop people flooding the server with requests. It is not passed on to Anthropic. We don't store or log IP addresses. Our hosting provider, Cloudflare, handles the connection under its own privacy terms.</p>
+<p>Like any internet service, our server sees your device's IP address when the game connects. We use a scrambled (hashed) form of it, for about a minute, to stop people flooding the server with requests. When a new player's game sets up the free cases (section 3), our server also keeps, for that day only, a scrambled form of the address (for an IPv6 address, of its first half, which names the network) with a count of the free-case keys set up from it, so that one device can't keep claiming the free cases. It is scrambled with a random key made for that day, and the count and the key are both deleted after that day (the next time a new player's game sets up the free cases), after which nothing can link the count to an address. The address is not passed on to Anthropic or Cartesia (except by versions before 1.1, see section 1), and we don't store or log the address itself. Our hosting provider, Cloudflare, handles the connection under its own privacy terms.</p>
 
 <h2>How long we keep things</h2>
 <table>
   <tr><th>What</th><th>Where</th><th>How long</th></tr>
   <tr><td>Your questions and the suspects' answers</td><td>Your device; passed through our server; Anthropic</td><td>On your device until you delete the app. Not stored by our server. Anthropic: deleted within 30 days, longer only for safety or legal reasons.</td></tr>
-  <tr><td>Cloud AI usage for the day (subscribers)</td><td>Our server, by anonymous transaction number</td><td>Until the subscription is next used on a later day</td></tr>
+  <tr><td>The sentences suspects speak (Plus)</td><td>Passed through our server; Cartesia</td><td>Not stored by our server. Cartesia: under its privacy policy.</td></tr>
+  <tr><td>Cloud AI usage for the day, and voice use for the month (subscribers)</td><td>Our server, by anonymous transaction number</td><td>Until the subscription is next used on a later day (voice: in a later month)</td></tr>
   <tr><td>Subscription status (subscribers)</td><td>Our server, by anonymous transaction number</td><td>Kept so refunds are honoured; deleted on request</td></tr>
   <tr><td>Free-case key, cases played and allowance</td><td>Our server, by App Attest key</td><td>Kept so free cases can't be claimed twice; deleted on request</td></tr>
   <tr><td>Daily total of free cloud AI use (all players)</td><td>Our server</td><td>35 days</td></tr>
   <tr><td>Daily event totals</td><td>Our server</td><td>Kept as totals; they identify no one</td></tr>
+  <tr><td>Crash and performance reports</td><td>Our server (Cloudflare)</td><td>30 days</td></tr>
+  <tr><td>Bug reports (test versions, only when you tap Send)</td><td>Our server (Cloudflare)</td><td>30 days</td></tr>
+  <tr><td>Scrambled address with the day's count of new free-case keys</td><td>Our server</td><td>That day; deleted after it, the next time a new player sets up the free cases</td></tr>
   <tr><td>Progress and settings</td><td>Your device</td><td>Until you delete the app or reset it in Settings</td></tr>
+  <tr><td>A copy of your progress (if signed in to iCloud)</td><td>Your own iCloud account (Apple); we can't see it</td><td>Until you delete it in iCloud storage settings</td></tr>
 </table>
 
 <h2>What we don't do</h2>
@@ -119,12 +137,12 @@
   <li><strong>Cloud AI:</strong> say no when asked, or change it any time in Settings &gt; Cloud AI.</li>
   <li><strong>Usage counts:</strong> turn them off in Settings &gt; Privacy.</li>
   <li><strong>Microphone and reminders:</strong> manage them in your iPhone's Settings app.</li>
-  <li><strong>Your progress:</strong> reset it in the game's Settings, or delete the app to remove everything on your device.</li>
+  <li><strong>Your progress:</strong> reset it in the game's Settings, or delete the app to remove everything on your device. Its iCloud copy is removed in your iPhone's Settings &gt; [your name] &gt; iCloud &gt; Manage Account Storage.</li>
   <li>Depending on where you live, you may have the right to ask what we hold about you, to have it corrected or deleted, or to object. Because we don't know who you are, we usually can't tell which records are yours; if you send us your subscription's transaction number (shown in your App Store purchase history) we will find and delete that record. Deleting the app removes everything stored on your device. You can also complain to your local data protection authority.</li>
 </ul>
 
 <h2>Where data is processed</h2>
-<p>Our server runs on Cloudflare's global network, close to where you are. Anthropic processes AI requests in the United States. Where the law requires it, these transfers are covered by the providers' standard data protection terms.</p>
+<p>Our server runs on Cloudflare's global network, close to where you are. Anthropic processes AI requests in the United States, and Cartesia, a company based in the United States, makes the suspects' voices. Where the law requires it, these transfers are covered by the providers' standard data protection terms.</p>
 
 <h2>Changes</h2>
 <p>If we change what the game does with your information, we will update this page and its date. If the change is significant, for example a new kind of data leaving your phone, the game will tell you and, where needed, ask you again.</p>
